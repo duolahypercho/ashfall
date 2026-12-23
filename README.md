@@ -115,3 +115,11 @@ In play, F1 shows two GPU times. The measured one also counts waiting for other 
 ## Code
 
 [ARCHITECTURE.md](ARCHITECTURE.md) explains the frame, the modules and the tests.
+
+## License
+
+The code in this repository (scripts, shaders and tools) is under the [MIT License](LICENSE).
+
+The license does not cover the characters and the rest of the game content: 3D models, animations, textures, pictures, sounds, music and voices. They are included so that you can play the game. All rights to them are reserved.
+
+The program `godot/tools/wgslc/bin/wgslc` contains open source libraries under their own licenses, listed in [THIRD_PARTY.md](godot/tools/wgslc/THIRD_PARTY.md).
