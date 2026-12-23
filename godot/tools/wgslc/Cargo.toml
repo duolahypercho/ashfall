@@ -1,0 +1,13 @@
+[package]
+name = "wgslc"
+version = "1.0.0"
+edition = "2021"
+description = "Compiles the project's WGSL passes to the SPIR-V that Godot's RenderingDevice loads"
+
+[dependencies]
+naga = { version = "30.0.2", default-features = false, features = ["wgsl-in", "spv-out"] }
+
+[profile.release]
+opt-level = 2
+
+[workspace]

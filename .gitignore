@@ -1,0 +1,21 @@
+# packages, builds and test pictures
+node_modules/
+dist/
+output/
+.snaps/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+
+# the Godot program, and everything Godot makes from the project on the first start
+godot-engine/
+godot/.godot/
+godot/tools/wgslc/target/
+
+# large art sources, not needed to play: original model exports and Blender working files
+godot/art/tripo/
+godot/fighters/models/source/work/
+godot/fighters/weapons/source/tmp/
+*.blend
+*.blend1

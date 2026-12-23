@@ -1,0 +1,2435 @@
+{
+	"sounds": {
+		"uiMove": {
+			"files": [
+				"uiMove_0.wav",
+				"uiMove_1.wav",
+				"uiMove_2.wav"
+			],
+			"loop": false,
+			"rms": -25,
+			"seconds": 0.05
+		},
+		"uiConfirm": {
+			"files": [
+				"uiConfirm_0.wav",
+				"uiConfirm_1.wav"
+			],
+			"loop": false,
+			"rms": -20,
+			"seconds": 0.3
+		},
+		"hitLight": {
+			"files": [
+				"hitLight_0.wav",
+				"hitLight_1.wav",
+				"hitLight_2.wav",
+				"hitLight_3.wav"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.2
+		},
+		"hitMedium": {
+			"files": [
+				"hitMedium_0.wav",
+				"hitMedium_1.wav",
+				"hitMedium_2.wav",
+				"hitMedium_3.wav"
+			],
+			"loop": false,
+			"rms": -10.5,
+			"seconds": 0.36
+		},
+		"hitHeavy": {
+			"files": [
+				"hitHeavy_0.ogg",
+				"hitHeavy_1.ogg",
+				"hitHeavy_2.ogg",
+				"hitHeavy_3.ogg"
+			],
+			"loop": false,
+			"rms": -9,
+			"seconds": 0.95
+		},
+		"blockLight": {
+			"files": [
+				"blockLight_0.wav",
+				"blockLight_1.wav",
+				"blockLight_2.wav"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.45
+		},
+		"blockHeavy": {
+			"files": [
+				"blockHeavy_0.ogg",
+				"blockHeavy_1.ogg",
+				"blockHeavy_2.ogg"
+			],
+			"loop": false,
+			"rms": -11.5,
+			"seconds": 0.75
+		},
+		"counter": {
+			"files": [
+				"counter_0.wav",
+				"counter_1.wav",
+				"counter_2.wav"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.4
+		},
+		"swingLight": {
+			"files": [
+				"swingLight_0.wav",
+				"swingLight_1.wav",
+				"swingLight_2.wav",
+				"swingLight_3.wav"
+			],
+			"loop": false,
+			"rms": -24,
+			"seconds": 0.15
+		},
+		"swingMedium": {
+			"files": [
+				"swingMedium_0.wav",
+				"swingMedium_1.wav",
+				"swingMedium_2.wav",
+				"swingMedium_3.wav"
+			],
+			"loop": false,
+			"rms": -21,
+			"seconds": 0.23
+		},
+		"swingHeavy": {
+			"files": [
+				"swingHeavy_0.wav",
+				"swingHeavy_1.wav",
+				"swingHeavy_2.wav",
+				"swingHeavy_3.wav"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 0.36
+		},
+		"footstep": {
+			"files": [
+				"footstep_0.wav",
+				"footstep_1.wav",
+				"footstep_2.wav",
+				"footstep_3.wav",
+				"footstep_4.wav",
+				"footstep_5.wav"
+			],
+			"loop": false,
+			"rms": -29,
+			"seconds": 0.13
+		},
+		"jump": {
+			"files": [
+				"jump_0.wav",
+				"jump_1.wav",
+				"jump_2.wav"
+			],
+			"loop": false,
+			"rms": -22,
+			"seconds": 0.24
+		},
+		"landSoft": {
+			"files": [
+				"landSoft_0.wav",
+				"landSoft_1.wav",
+				"landSoft_2.wav"
+			],
+			"loop": false,
+			"rms": -21,
+			"seconds": 0.28
+		},
+		"landHard": {
+			"files": [
+				"landHard_0.wav",
+				"landHard_1.wav",
+				"landHard_2.wav"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.55
+		},
+		"dash": {
+			"files": [
+				"dash_0.wav",
+				"dash_1.wav",
+				"dash_2.wav"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 0.38
+		},
+		"airdash": {
+			"files": [
+				"airdash_0.wav",
+				"airdash_1.wav",
+				"airdash_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"teleport": {
+			"files": [
+				"teleport_0.wav",
+				"teleport_1.wav"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 0.5
+		},
+		"slide": {
+			"files": [
+				"slide_0.wav",
+				"slide_1.wav"
+			],
+			"loop": false,
+			"rms": -22,
+			"seconds": 0.5
+		},
+		"knockdown": {
+			"files": [
+				"knockdown_0.ogg",
+				"knockdown_1.ogg",
+				"knockdown_2.ogg"
+			],
+			"loop": false,
+			"rms": -12.5,
+			"seconds": 0.8
+		},
+		"groundbounce": {
+			"files": [
+				"groundbounce_0.ogg",
+				"groundbounce_1.ogg",
+				"groundbounce_2.ogg"
+			],
+			"loop": false,
+			"rms": -10.5,
+			"seconds": 1.2
+		},
+		"shot_orb": {
+			"files": [
+				"shot_orb_0.wav",
+				"shot_orb_1.wav",
+				"shot_orb_2.wav"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.6
+		},
+		"shot_spear": {
+			"files": [
+				"shot_spear_0.wav",
+				"shot_spear_1.wav",
+				"shot_spear_2.wav"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.6
+		},
+		"hum_orb": {
+			"files": [
+				"hum_orb_0.wav"
+			],
+			"loop": true,
+			"rms": -23,
+			"seconds": 1.2
+		},
+		"hum_spear": {
+			"files": [
+				"hum_spear_0.wav"
+			],
+			"loop": true,
+			"rms": -23,
+			"seconds": 1.2
+		},
+		"charge_raiken": {
+			"files": [
+				"charge_raiken_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"charge_enma": {
+			"files": [
+				"charge_enma_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"boom_orb": {
+			"files": [
+				"boom_orb_0.ogg",
+				"boom_orb_1.ogg"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 1.5
+		},
+		"boom_spear": {
+			"files": [
+				"boom_spear_0.ogg",
+				"boom_spear_1.ogg"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 1.5
+		},
+		"wallbounce": {
+			"files": [
+				"wallbounce_0.ogg",
+				"wallbounce_1.ogg"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 1.5
+		},
+		"clash": {
+			"files": [
+				"clash_0.ogg",
+				"clash_1.ogg"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 1.8
+		},
+		"hitSuper": {
+			"files": [
+				"hitSuper_0.ogg",
+				"hitSuper_1.ogg",
+				"hitSuper_2.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 2.6
+		},
+		"roundStart": {
+			"files": [
+				"roundStart_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.8
+		},
+		"fight": {
+			"files": [
+				"fight_0.ogg"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 1.7
+		},
+		"powerup_raiken": {
+			"files": [
+				"powerup_raiken_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"powerup_enma": {
+			"files": [
+				"powerup_enma_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"super_raiken": {
+			"files": [
+				"super_raiken_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"super_enma": {
+			"files": [
+				"super_enma_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"beamCharge0": {
+			"files": [
+				"beamCharge0_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 2.6
+		},
+		"beamCharge1": {
+			"files": [
+				"beamCharge1_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 2.6
+		},
+		"beamBlast0": {
+			"files": [
+				"beamBlast0_0.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 3
+		},
+		"beamBlast1": {
+			"files": [
+				"beamBlast1_0.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 3
+		},
+		"beamLoop0": {
+			"files": [
+				"beamLoop0_0.wav"
+			],
+			"loop": true,
+			"rms": -14.5,
+			"seconds": 2.4
+		},
+		"beamLoop1": {
+			"files": [
+				"beamLoop1_0.wav"
+			],
+			"loop": true,
+			"rms": -14.5,
+			"seconds": 2.4
+		},
+		"beamEnd": {
+			"files": [
+				"beamEnd_0.ogg",
+				"beamEnd_1.ogg"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 1.4
+		},
+		"ko": {
+			"files": [
+				"ko_0.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 3.8
+		},
+		"win": {
+			"files": [
+				"win_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 2.8
+		},
+		"timeUp": {
+			"files": [
+				"timeUp_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 2.4
+		},
+		"wind": {
+			"files": [
+				"wind_0.wav"
+			],
+			"loop": true,
+			"rms": -24,
+			"seconds": 11
+		},
+		"rumble": {
+			"files": [
+				"rumble_0.wav"
+			],
+			"loop": true,
+			"rms": -22,
+			"seconds": 17
+		},
+		"uiBack": {
+			"files": [
+				"uiBack_0.wav"
+			],
+			"loop": false,
+			"rms": -22,
+			"seconds": 0.2
+		},
+		"whiff": {
+			"files": [
+				"whiff_0.wav",
+				"whiff_1.wav",
+				"whiff_2.wav",
+				"whiff_3.wav"
+			],
+			"loop": false,
+			"rms": -27,
+			"seconds": 0.19
+		},
+		"swing_staff": {
+			"files": [
+				"swing_staff_0.wav",
+				"swing_staff_1.wav",
+				"swing_staff_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.34
+		},
+		"swing_naginata": {
+			"files": [
+				"swing_naginata_0.wav",
+				"swing_naginata_1.wav",
+				"swing_naginata_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.27
+		},
+		"swing_fan": {
+			"files": [
+				"swing_fan_0.wav",
+				"swing_fan_1.wav",
+				"swing_fan_2.wav"
+			],
+			"loop": false,
+			"rms": -20,
+			"seconds": 0.2
+		},
+		"swing_ribbon": {
+			"files": [
+				"swing_ribbon_0.wav",
+				"swing_ribbon_1.wav",
+				"swing_ribbon_2.wav"
+			],
+			"loop": false,
+			"rms": -21,
+			"seconds": 0.3
+		},
+		"swing_wing": {
+			"files": [
+				"swing_wing_0.wav",
+				"swing_wing_1.wav",
+				"swing_wing_2.wav"
+			],
+			"loop": false,
+			"rms": -20,
+			"seconds": 0.3
+		},
+		"swing_stone": {
+			"files": [
+				"swing_stone_0.wav",
+				"swing_stone_1.wav",
+				"swing_stone_2.wav"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 0.42
+		},
+		"zap_raiken": {
+			"files": [
+				"zap_raiken_0.wav",
+				"zap_raiken_1.wav",
+				"zap_raiken_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"zap_enma": {
+			"files": [
+				"zap_enma_0.wav",
+				"zap_enma_1.wav",
+				"zap_enma_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"zap_gozan": {
+			"files": [
+				"zap_gozan_0.wav",
+				"zap_gozan_1.wav",
+				"zap_gozan_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"super_gozan": {
+			"files": [
+				"super_gozan_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"powerup_gozan": {
+			"files": [
+				"powerup_gozan_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"charge_gozan": {
+			"files": [
+				"charge_gozan_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"zap_kuroha": {
+			"files": [
+				"zap_kuroha_0.wav",
+				"zap_kuroha_1.wav",
+				"zap_kuroha_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"super_kuroha": {
+			"files": [
+				"super_kuroha_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"powerup_kuroha": {
+			"files": [
+				"powerup_kuroha_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"charge_kuroha": {
+			"files": [
+				"charge_kuroha_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"zap_seiran": {
+			"files": [
+				"zap_seiran_0.wav",
+				"zap_seiran_1.wav",
+				"zap_seiran_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"super_seiran": {
+			"files": [
+				"super_seiran_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"powerup_seiran": {
+			"files": [
+				"powerup_seiran_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"charge_seiran": {
+			"files": [
+				"charge_seiran_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"zap_hisame": {
+			"files": [
+				"zap_hisame_0.wav",
+				"zap_hisame_1.wav",
+				"zap_hisame_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"super_hisame": {
+			"files": [
+				"super_hisame_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"powerup_hisame": {
+			"files": [
+				"powerup_hisame_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"charge_hisame": {
+			"files": [
+				"charge_hisame_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"zap_wukong": {
+			"files": [
+				"zap_wukong_0.wav",
+				"zap_wukong_1.wav",
+				"zap_wukong_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"super_wukong": {
+			"files": [
+				"super_wukong_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"powerup_wukong": {
+			"files": [
+				"powerup_wukong_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"charge_wukong": {
+			"files": [
+				"charge_wukong_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"zap_lingyu": {
+			"files": [
+				"zap_lingyu_0.wav",
+				"zap_lingyu_1.wav",
+				"zap_lingyu_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"super_lingyu": {
+			"files": [
+				"super_lingyu_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"powerup_lingyu": {
+			"files": [
+				"powerup_lingyu_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"charge_lingyu": {
+			"files": [
+				"charge_lingyu_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"zap_hitman": {
+			"files": [
+				"zap_hitman_0.wav",
+				"zap_hitman_1.wav",
+				"zap_hitman_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.45
+		},
+		"super_hitman": {
+			"files": [
+				"super_hitman_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"powerup_hitman": {
+			"files": [
+				"powerup_hitman_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"charge_hitman": {
+			"files": [
+				"charge_hitman_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"zap_jackpot": {
+			"files": [
+				"zap_jackpot_0.wav",
+				"zap_jackpot_1.wav",
+				"zap_jackpot_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.32
+		},
+		"super_jackpot": {
+			"files": [
+				"super_jackpot_0.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 2
+		},
+		"powerup_jackpot": {
+			"files": [
+				"powerup_jackpot_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.6
+		},
+		"charge_jackpot": {
+			"files": [
+				"charge_jackpot_0.wav"
+			],
+			"loop": true,
+			"rms": -18,
+			"seconds": 2.4
+		},
+		"shot_boulder": {
+			"files": [
+				"shot_boulder_0.wav",
+				"shot_boulder_1.wav"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.6
+		},
+		"shot_feather": {
+			"files": [
+				"shot_feather_0.wav",
+				"shot_feather_1.wav",
+				"shot_feather_2.wav"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 0.25
+		},
+		"shot_tornado": {
+			"files": [
+				"shot_tornado_0.ogg",
+				"shot_tornado_1.ogg"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.9
+		},
+		"shot_ice": {
+			"files": [
+				"shot_ice_0.wav",
+				"shot_ice_1.wav",
+				"shot_ice_2.wav"
+			],
+			"loop": false,
+			"rms": -16,
+			"seconds": 0.4
+		},
+		"shot_staff": {
+			"files": [
+				"shot_staff_0.wav",
+				"shot_staff_1.wav",
+				"shot_staff_2.wav"
+			],
+			"loop": false,
+			"rms": -16,
+			"seconds": 0.4
+		},
+		"shot_jade": {
+			"files": [
+				"shot_jade_0.ogg",
+				"shot_jade_1.ogg",
+				"shot_jade_2.ogg"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 0.8
+		},
+		"shot_bullet": {
+			"files": [
+				"shot_bullet_0.wav",
+				"shot_bullet_1.wav",
+				"shot_bullet_2.wav",
+				"shot_bullet_3.wav"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.6
+		},
+		"shot_rocket": {
+			"files": [
+				"shot_rocket_0.ogg",
+				"shot_rocket_1.ogg"
+			],
+			"loop": false,
+			"rms": -10.5,
+			"seconds": 1
+		},
+		"shot_coin": {
+			"files": [
+				"shot_coin_0.wav",
+				"shot_coin_1.wav",
+				"shot_coin_2.wav",
+				"shot_coin_3.wav"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 0.3
+		},
+		"boom_boulder": {
+			"files": [
+				"boom_boulder_0.ogg",
+				"boom_boulder_1.ogg"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 1.2
+		},
+		"boom_feather": {
+			"files": [
+				"boom_feather_0.ogg",
+				"boom_feather_1.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.7
+		},
+		"boom_tornado": {
+			"files": [
+				"boom_tornado_0.ogg",
+				"boom_tornado_1.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 1.1
+		},
+		"boom_ice": {
+			"files": [
+				"boom_ice_0.ogg",
+				"boom_ice_1.ogg"
+			],
+			"loop": false,
+			"rms": -11.5,
+			"seconds": 1
+		},
+		"boom_staff": {
+			"files": [
+				"boom_staff_0.ogg",
+				"boom_staff_1.ogg"
+			],
+			"loop": false,
+			"rms": -11.5,
+			"seconds": 0.8
+		},
+		"boom_jade": {
+			"files": [
+				"boom_jade_0.ogg",
+				"boom_jade_1.ogg"
+			],
+			"loop": false,
+			"rms": -12.5,
+			"seconds": 1.3
+		},
+		"boom_bullet": {
+			"files": [
+				"boom_bullet_0.wav",
+				"boom_bullet_1.wav"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.45
+		},
+		"boom_rocket": {
+			"files": [
+				"boom_rocket_0.ogg",
+				"boom_rocket_1.ogg"
+			],
+			"loop": false,
+			"rms": -8.5,
+			"seconds": 2.4
+		},
+		"boom_coin": {
+			"files": [
+				"boom_coin_0.wav",
+				"boom_coin_1.wav"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.6
+		},
+		"hum_tornado": {
+			"files": [
+				"hum_tornado_0.wav"
+			],
+			"loop": true,
+			"rms": -21,
+			"seconds": 1.6
+		},
+		"hum_jade": {
+			"files": [
+				"hum_jade_0.wav"
+			],
+			"loop": true,
+			"rms": -26,
+			"seconds": 1.6
+		},
+		"hum_rocket": {
+			"files": [
+				"hum_rocket_0.wav"
+			],
+			"loop": true,
+			"rms": -19,
+			"seconds": 1.2
+		},
+		"cancel": {
+			"files": [
+				"cancel_0.wav",
+				"cancel_1.wav"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.5
+		},
+		"escape": {
+			"files": [
+				"escape_0.ogg",
+				"escape_1.ogg"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.7
+		},
+		"substitute": {
+			"files": [
+				"substitute_0.wav",
+				"substitute_1.wav"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.6
+		},
+		"sidestep": {
+			"files": [
+				"sidestep_0.wav",
+				"sidestep_1.wav",
+				"sidestep_2.wav"
+			],
+			"loop": false,
+			"rms": -23,
+			"seconds": 0.2
+		},
+		"armor": {
+			"files": [
+				"armor_0.wav",
+				"armor_1.wav",
+				"armor_2.wav"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.45
+		},
+		"burn_start": {
+			"files": [
+				"burn_start_0.ogg",
+				"burn_start_1.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 1
+		},
+		"burn_loop": {
+			"files": [
+				"burn_loop_0.wav"
+			],
+			"loop": true,
+			"rms": -27,
+			"seconds": 2
+		},
+		"burn_tick": {
+			"files": [
+				"burn_tick_0.wav",
+				"burn_tick_1.wav",
+				"burn_tick_2.wav"
+			],
+			"loop": false,
+			"rms": -21,
+			"seconds": 0.3
+		},
+		"wall_raise": {
+			"files": [
+				"wall_raise_0.ogg",
+				"wall_raise_1.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.9
+		},
+		"wall_hit": {
+			"files": [
+				"wall_hit_0.wav",
+				"wall_hit_1.wav",
+				"wall_hit_2.wav"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.35
+		},
+		"wall_break": {
+			"files": [
+				"wall_break_0.ogg",
+				"wall_break_1.ogg"
+			],
+			"loop": false,
+			"rms": -10.5,
+			"seconds": 1.3
+		},
+		"wall_crumble": {
+			"files": [
+				"wall_crumble_0.ogg",
+				"wall_crumble_1.ogg"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 1.1
+		},
+		"clone_spawn": {
+			"files": [
+				"clone_spawn_0.wav",
+				"clone_spawn_1.wav"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 0.3
+		},
+		"clone_strike": {
+			"files": [
+				"clone_strike_0.wav",
+				"clone_strike_1.wav"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 0.35
+		},
+		"clone_pop": {
+			"files": [
+				"clone_pop_0.wav",
+				"clone_pop_1.wav"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 0.3
+		},
+		"tornado_lift": {
+			"files": [
+				"tornado_lift_0.ogg",
+				"tornado_lift_1.ogg"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.8
+		},
+		"tornado_return": {
+			"files": [
+				"tornado_return_0.wav",
+				"tornado_return_1.wav"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.6
+		},
+		"ice_start": {
+			"files": [
+				"ice_start_0.ogg",
+				"ice_start_1.ogg"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 1.1
+		},
+		"ice_end": {
+			"files": [
+				"ice_end_0.ogg",
+				"ice_end_1.ogg"
+			],
+			"loop": false,
+			"rms": -20,
+			"seconds": 0.8
+		},
+		"stance_start": {
+			"files": [
+				"stance_start_0.ogg",
+				"stance_start_1.ogg"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 0.9
+		},
+		"stance_catch": {
+			"files": [
+				"stance_catch_0.ogg",
+				"stance_catch_1.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 0.9
+		},
+		"extend": {
+			"files": [
+				"extend_0.wav",
+				"extend_1.wav"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 0.35
+		},
+		"orb_hang": {
+			"files": [
+				"orb_hang_0.ogg",
+				"orb_hang_1.ogg"
+			],
+			"loop": false,
+			"rms": -20,
+			"seconds": 0.9
+		},
+		"orb_return": {
+			"files": [
+				"orb_return_0.wav",
+				"orb_return_1.wav"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 0.45
+		},
+		"orb_broken": {
+			"files": [
+				"orb_broken_0.wav",
+				"orb_broken_1.wav"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.6
+		},
+		"laser_aim": {
+			"files": [
+				"laser_aim_0.ogg"
+			],
+			"loop": false,
+			"rms": -22,
+			"seconds": 0.7
+		},
+		"laser_fire": {
+			"files": [
+				"laser_fire_0.ogg",
+				"laser_fire_1.ogg"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 0.8
+		},
+		"reload": {
+			"files": [
+				"reload_0.ogg",
+				"reload_1.ogg"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.9
+		},
+		"reload_done": {
+			"files": [
+				"reload_done_0.wav",
+				"reload_done_1.wav"
+			],
+			"loop": false,
+			"rms": -16,
+			"seconds": 0.3
+		},
+		"reel_spin": {
+			"files": [
+				"reel_spin_0.wav"
+			],
+			"loop": true,
+			"rms": -24,
+			"seconds": 0.8
+		},
+		"reel_stop": {
+			"files": [
+				"reel_stop_0.wav",
+				"reel_stop_1.wav",
+				"reel_stop_2.wav"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.6
+		},
+		"reel_win": {
+			"files": [
+				"reel_win_0.ogg"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 1.3
+		},
+		"reel_heal": {
+			"files": [
+				"reel_heal_0.ogg"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 1.2
+		},
+		"reel_dud": {
+			"files": [
+				"reel_dud_0.ogg"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.9
+		},
+		"desk_mark": {
+			"files": [
+				"desk_mark_0.wav",
+				"desk_mark_1.wav"
+			],
+			"loop": false,
+			"rms": -20,
+			"seconds": 0.6
+		},
+		"desk_slam": {
+			"files": [
+				"desk_slam_0.ogg",
+				"desk_slam_1.ogg"
+			],
+			"loop": false,
+			"rms": -8.5,
+			"seconds": 1.4
+		},
+		"coins_mark": {
+			"files": [
+				"coins_mark_0.ogg",
+				"coins_mark_1.ogg"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 0.7
+		},
+		"grab": {
+			"files": [
+				"grab_0.wav",
+				"grab_1.wav"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.25
+		},
+		"mark": {
+			"files": [
+				"mark_0.wav",
+				"mark_1.wav"
+			],
+			"loop": false,
+			"rms": -25,
+			"seconds": 0.3
+		},
+		"guardbreak": {
+			"files": [
+				"guardbreak_0.ogg",
+				"guardbreak_1.ogg"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 0.9
+		},
+		"u_tenrai_charge": {
+			"files": [
+				"u_tenrai_charge_0.ogg"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.7
+		},
+		"u_tenrai_vanish": {
+			"files": [
+				"u_tenrai_vanish_0.wav"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.45
+		},
+		"u_tenrai_snap": {
+			"files": [
+				"u_tenrai_snap_0.wav",
+				"u_tenrai_snap_1.wav",
+				"u_tenrai_snap_2.wav",
+				"u_tenrai_snap_3.wav"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.22
+		},
+		"u_tenrai_rise": {
+			"files": [
+				"u_tenrai_rise_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.7
+		},
+		"u_tenrai_sky": {
+			"files": [
+				"u_tenrai_sky_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 1
+		},
+		"u_tenrai_bolt": {
+			"files": [
+				"u_tenrai_bolt_0.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 2.8
+		},
+		"u_tenrai_roll": {
+			"files": [
+				"u_tenrai_roll_0.ogg"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 2
+		},
+		"u_jigoku_charge": {
+			"files": [
+				"u_jigoku_charge_0.ogg"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.75
+		},
+		"u_jigoku_grip": {
+			"files": [
+				"u_jigoku_grip_0.wav"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.5
+		},
+		"u_jigoku_butt": {
+			"files": [
+				"u_jigoku_butt_0.wav",
+				"u_jigoku_butt_1.wav"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 0.5
+		},
+		"u_jigoku_growl": {
+			"files": [
+				"u_jigoku_growl_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.8
+		},
+		"u_jigoku_throw": {
+			"files": [
+				"u_jigoku_throw_0.ogg"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.7
+		},
+		"u_jigoku_swing": {
+			"files": [
+				"u_jigoku_swing_0.wav"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.55
+		},
+		"u_jigoku_iron": {
+			"files": [
+				"u_jigoku_iron_0.ogg"
+			],
+			"loop": false,
+			"rms": -8.5,
+			"seconds": 1.4
+		},
+		"u_jigoku_leap": {
+			"files": [
+				"u_jigoku_leap_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.7
+		},
+		"u_jigoku_crash": {
+			"files": [
+				"u_jigoku_crash_0.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 2.6
+		},
+		"u_jigoku_fire": {
+			"files": [
+				"u_jigoku_fire_0.ogg"
+			],
+			"loop": false,
+			"rms": -16,
+			"seconds": 2.4
+		},
+		"u_dai_charge": {
+			"files": [
+				"u_dai_charge_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.75
+		},
+		"u_dai_hands": {
+			"files": [
+				"u_dai_hands_0.wav"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.6
+		},
+		"u_dai_rise": {
+			"files": [
+				"u_dai_rise_0.ogg",
+				"u_dai_rise_1.ogg"
+			],
+			"loop": false,
+			"rms": -11.5,
+			"seconds": 0.95
+		},
+		"u_dai_clap": {
+			"files": [
+				"u_dai_clap_0.ogg"
+			],
+			"loop": false,
+			"rms": -8.5,
+			"seconds": 1.5
+		},
+		"u_dai_swing": {
+			"files": [
+				"u_dai_swing_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.7
+		},
+		"u_dai_hit": {
+			"files": [
+				"u_dai_hit_0.wav",
+				"u_dai_hit_1.wav",
+				"u_dai_hit_2.wav"
+			],
+			"loop": false,
+			"rms": -9,
+			"seconds": 0.6
+		},
+		"u_dai_slab": {
+			"files": [
+				"u_dai_slab_0.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 2.4
+		},
+		"u_dai_settle": {
+			"files": [
+				"u_dai_settle_0.ogg"
+			],
+			"loop": false,
+			"rms": -22,
+			"seconds": 1.8
+		},
+		"u_yami_charge": {
+			"files": [
+				"u_yami_charge_0.wav"
+			],
+			"loop": false,
+			"rms": -16,
+			"seconds": 0.5
+		},
+		"u_yami_blade": {
+			"files": [
+				"u_yami_blade_0.wav",
+				"u_yami_blade_1.wav",
+				"u_yami_blade_2.wav",
+				"u_yami_blade_3.wav"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.35
+		},
+		"u_yami_feather": {
+			"files": [
+				"u_yami_feather_0.wav",
+				"u_yami_feather_1.wav",
+				"u_yami_feather_2.wav"
+			],
+			"loop": false,
+			"rms": -21,
+			"seconds": 0.35
+		},
+		"u_yami_wings": {
+			"files": [
+				"u_yami_wings_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 1.1
+		},
+		"u_yami_dive": {
+			"files": [
+				"u_yami_dive_0.wav"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.5
+		},
+		"u_yami_strike": {
+			"files": [
+				"u_yami_strike_0.ogg"
+			],
+			"loop": false,
+			"rms": -9,
+			"seconds": 1
+		},
+		"u_yami_settle": {
+			"files": [
+				"u_yami_settle_0.ogg"
+			],
+			"loop": false,
+			"rms": -27,
+			"seconds": 1.6
+		},
+		"u_tenpu_snap": {
+			"files": [
+				"u_tenpu_snap_0.wav",
+				"u_tenpu_snap_1.wav"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.3
+		},
+		"u_tenpu_gust": {
+			"files": [
+				"u_tenpu_gust_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.8
+		},
+		"u_tenpu_howl": {
+			"files": [
+				"u_tenpu_howl_0.wav"
+			],
+			"loop": true,
+			"rms": -13,
+			"seconds": 2.4
+		},
+		"u_tenpu_fan": {
+			"files": [
+				"u_tenpu_fan_0.wav",
+				"u_tenpu_fan_1.wav",
+				"u_tenpu_fan_2.wav"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.3
+		},
+		"u_tenpu_clap": {
+			"files": [
+				"u_tenpu_clap_0.ogg"
+			],
+			"loop": false,
+			"rms": -8,
+			"seconds": 1.2
+		},
+		"u_zet_charge": {
+			"files": [
+				"u_zet_charge_0.wav"
+			],
+			"loop": false,
+			"rms": -27,
+			"seconds": 0.6
+		},
+		"u_zet_breath": {
+			"files": [
+				"u_zet_breath_0.ogg",
+				"u_zet_breath_1.ogg"
+			],
+			"loop": false,
+			"rms": -30,
+			"seconds": 0.8
+		},
+		"u_zet_snow": {
+			"files": [
+				"u_zet_snow_0.ogg"
+			],
+			"loop": false,
+			"rms": -36,
+			"seconds": 1.3
+		},
+		"u_zet_cut": {
+			"files": [
+				"u_zet_cut_0.wav"
+			],
+			"loop": false,
+			"rms": -16,
+			"seconds": 0.4
+		},
+		"u_zet_wipe": {
+			"files": [
+				"u_zet_wipe_0.wav"
+			],
+			"loop": false,
+			"rms": -29,
+			"seconds": 0.3
+		},
+		"u_zet_burst": {
+			"files": [
+				"u_zet_burst_0.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 2.2
+		},
+		"u_zet_plant": {
+			"files": [
+				"u_zet_plant_0.wav"
+			],
+			"loop": false,
+			"rms": -20,
+			"seconds": 0.4
+		},
+		"u_sei_charge": {
+			"files": [
+				"u_sei_charge_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.65
+		},
+		"u_sei_tail": {
+			"files": [
+				"u_sei_tail_0.wav",
+				"u_sei_tail_1.wav",
+				"u_sei_tail_2.wav"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 0.24
+		},
+		"u_sei_knock": {
+			"files": [
+				"u_sei_knock_0.wav",
+				"u_sei_knock_1.wav",
+				"u_sei_knock_2.wav"
+			],
+			"loop": false,
+			"rms": -10.5,
+			"seconds": 0.45
+		},
+		"u_sei_grow": {
+			"files": [
+				"u_sei_grow_0.ogg"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.8
+		},
+		"u_sei_pillar": {
+			"files": [
+				"u_sei_pillar_0.ogg"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 1.1
+		},
+		"u_sei_swing": {
+			"files": [
+				"u_sei_swing_0.ogg"
+			],
+			"loop": false,
+			"rms": -11.5,
+			"seconds": 0.7
+		},
+		"u_sei_slam": {
+			"files": [
+				"u_sei_slam_0.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 2
+		},
+		"u_sei_bite": {
+			"files": [
+				"u_sei_bite_0.wav"
+			],
+			"loop": false,
+			"rms": -24,
+			"seconds": 0.45
+		},
+		"u_hou_charge": {
+			"files": [
+				"u_hou_charge_0.ogg"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 1.6
+		},
+		"u_hou_bowl": {
+			"files": [
+				"u_hou_bowl_0.ogg",
+				"u_hou_bowl_1.ogg",
+				"u_hou_bowl_2.ogg"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 1.5
+		},
+		"u_hou_orbit": {
+			"files": [
+				"u_hou_orbit_0.ogg"
+			],
+			"loop": false,
+			"rms": -24,
+			"seconds": 1.8
+		},
+		"u_hou_ring": {
+			"files": [
+				"u_hou_ring_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 1.3
+		},
+		"u_hou_sword": {
+			"files": [
+				"u_hou_sword_0.ogg",
+				"u_hou_sword_1.ogg",
+				"u_hou_sword_2.ogg",
+				"u_hou_sword_3.ogg"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.8
+		},
+		"u_hou_flick": {
+			"files": [
+				"u_hou_flick_0.ogg"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 2.4
+		},
+		"u_hou_sheath": {
+			"files": [
+				"u_hou_sheath_0.ogg"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 1
+		},
+		"u_shu_cock": {
+			"files": [
+				"u_shu_cock_0.wav"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 0.55
+		},
+		"u_shu_draw": {
+			"files": [
+				"u_shu_draw_0.wav"
+			],
+			"loop": false,
+			"rms": -20,
+			"seconds": 0.35
+		},
+		"u_shu_slash": {
+			"files": [
+				"u_shu_slash_0.wav",
+				"u_shu_slash_1.wav",
+				"u_shu_slash_2.wav"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.2
+		},
+		"u_shu_pistol": {
+			"files": [
+				"u_shu_pistol_0.wav",
+				"u_shu_pistol_1.wav",
+				"u_shu_pistol_2.wav"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 0.55
+		},
+		"u_shu_burst": {
+			"files": [
+				"u_shu_burst_0.wav",
+				"u_shu_burst_1.wav",
+				"u_shu_burst_2.wav"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 0.55
+		},
+		"u_shu_casings": {
+			"files": [
+				"u_shu_casings_0.ogg",
+				"u_shu_casings_1.ogg",
+				"u_shu_casings_2.ogg"
+			],
+			"loop": false,
+			"rms": -24,
+			"seconds": 0.7
+		},
+		"u_shu_bazooka": {
+			"files": [
+				"u_shu_bazooka_0.ogg"
+			],
+			"loop": false,
+			"rms": -9,
+			"seconds": 1.3
+		},
+		"u_shu_tie": {
+			"files": [
+				"u_shu_tie_0.wav"
+			],
+			"loop": false,
+			"rms": -26,
+			"seconds": 0.4
+		},
+		"u_all_charge": {
+			"files": [
+				"u_all_charge_0.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.65
+		},
+		"u_all_wheels": {
+			"files": [
+				"u_all_wheels_0.ogg",
+				"u_all_wheels_1.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.9
+		},
+		"u_all_keyboard": {
+			"files": [
+				"u_all_keyboard_0.wav",
+				"u_all_keyboard_1.wav",
+				"u_all_keyboard_2.wav"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 0.45
+		},
+		"u_all_keys": {
+			"files": [
+				"u_all_keys_0.ogg"
+			],
+			"loop": false,
+			"rms": -17,
+			"seconds": 1
+		},
+		"u_all_machine": {
+			"files": [
+				"u_all_machine_0.ogg"
+			],
+			"loop": false,
+			"rms": -7.5,
+			"seconds": 2.4
+		},
+		"u_all_coins": {
+			"files": [
+				"u_all_coins_0.ogg"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 2
+		},
+		"swing_knife": {
+			"files": [
+				"swing_knife_0.wav",
+				"swing_knife_1.wav",
+				"swing_knife_2.wav"
+			],
+			"loop": false,
+			"rms": -24,
+			"seconds": 0.4
+		},
+		"hit_knife": {
+			"files": [
+				"hit_knife_0.wav",
+				"hit_knife_1.wav",
+				"hit_knife_2.wav"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.45
+		},
+		"swing_pistol": {
+			"files": [
+				"swing_pistol_0.wav",
+				"swing_pistol_1.wav",
+				"swing_pistol_2.wav"
+			],
+			"loop": false,
+			"rms": -25,
+			"seconds": 0.4
+		},
+		"hit_pistol": {
+			"files": [
+				"hit_pistol_0.wav",
+				"hit_pistol_1.wav",
+				"hit_pistol_2.wav"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 0.45
+		},
+		"swing_butt": {
+			"files": [
+				"swing_butt_0.wav",
+				"swing_butt_1.wav",
+				"swing_butt_2.wav"
+			],
+			"loop": false,
+			"rms": -21,
+			"seconds": 0.4
+		},
+		"hit_butt": {
+			"files": [
+				"hit_butt_0.wav",
+				"hit_butt_1.wav",
+				"hit_butt_2.wav"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.45
+		},
+		"swing_club": {
+			"files": [
+				"swing_club_0.wav",
+				"swing_club_1.wav",
+				"swing_club_2.wav"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 0.4
+		},
+		"hit_club": {
+			"files": [
+				"hit_club_0.wav",
+				"hit_club_1.wav",
+				"hit_club_2.wav"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 0.45
+		},
+		"swing_maul": {
+			"files": [
+				"swing_maul_0.wav",
+				"swing_maul_1.wav",
+				"swing_maul_2.wav"
+			],
+			"loop": false,
+			"rms": -18,
+			"seconds": 0.4
+		},
+		"hit_maul": {
+			"files": [
+				"hit_maul_0.wav",
+				"hit_maul_1.wav",
+				"hit_maul_2.wav"
+			],
+			"loop": false,
+			"rms": -9,
+			"seconds": 0.45
+		},
+		"hit_stone": {
+			"files": [
+				"hit_stone_0.wav",
+				"hit_stone_1.wav",
+				"hit_stone_2.wav"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.45
+		},
+		"hit_staff": {
+			"files": [
+				"hit_staff_0.wav",
+				"hit_staff_1.wav",
+				"hit_staff_2.wav"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.45
+		},
+		"hit_naginata": {
+			"files": [
+				"hit_naginata_0.wav",
+				"hit_naginata_1.wav",
+				"hit_naginata_2.wav"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.45
+		},
+		"hit_shaft": {
+			"files": [
+				"hit_shaft_0.wav",
+				"hit_shaft_1.wav",
+				"hit_shaft_2.wav"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.45
+		},
+		"hit_fan": {
+			"files": [
+				"hit_fan_0.wav",
+				"hit_fan_1.wav",
+				"hit_fan_2.wav"
+			],
+			"loop": false,
+			"rms": -13,
+			"seconds": 0.45
+		},
+		"swing_blade": {
+			"files": [
+				"swing_blade_0.wav",
+				"swing_blade_1.wav",
+				"swing_blade_2.wav"
+			],
+			"loop": false,
+			"rms": -22,
+			"seconds": 0.4
+		},
+		"hit_blade": {
+			"files": [
+				"hit_blade_0.wav",
+				"hit_blade_1.wav",
+				"hit_blade_2.wav"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.45
+		},
+		"swing_jian": {
+			"files": [
+				"swing_jian_0.wav",
+				"swing_jian_1.wav",
+				"swing_jian_2.wav"
+			],
+			"loop": false,
+			"rms": -23,
+			"seconds": 0.4
+		},
+		"hit_jian": {
+			"files": [
+				"hit_jian_0.wav",
+				"hit_jian_1.wav",
+				"hit_jian_2.wav"
+			],
+			"loop": false,
+			"rms": -12,
+			"seconds": 0.45
+		},
+		"swing_vajra": {
+			"files": [
+				"swing_vajra_0.wav",
+				"swing_vajra_1.wav",
+				"swing_vajra_2.wav"
+			],
+			"loop": false,
+			"rms": -21,
+			"seconds": 0.4
+		},
+		"hit_vajra": {
+			"files": [
+				"hit_vajra_0.wav",
+				"hit_vajra_1.wav",
+				"hit_vajra_2.wav"
+			],
+			"loop": false,
+			"rms": -10,
+			"seconds": 0.45
+		},
+		"swing_keyboard": {
+			"files": [
+				"swing_keyboard_0.wav",
+				"swing_keyboard_1.wav",
+				"swing_keyboard_2.wav"
+			],
+			"loop": false,
+			"rms": -22,
+			"seconds": 0.4
+		},
+		"hit_keyboard": {
+			"files": [
+				"hit_keyboard_0.wav",
+				"hit_keyboard_1.wav",
+				"hit_keyboard_2.wav"
+			],
+			"loop": false,
+			"rms": -11,
+			"seconds": 0.45
+		},
+		"swing_chair": {
+			"files": [
+				"swing_chair_0.wav",
+				"swing_chair_1.wav",
+				"swing_chair_2.wav"
+			],
+			"loop": false,
+			"rms": -19,
+			"seconds": 0.4
+		},
+		"hit_chair": {
+			"files": [
+				"hit_chair_0.wav",
+				"hit_chair_1.wav",
+				"hit_chair_2.wav"
+			],
+			"loop": false,
+			"rms": -9.5,
+			"seconds": 0.45
+		},
+		"brk_stone": {
+			"files": [
+				"brk_stone_0.wav",
+				"brk_stone_1.wav",
+				"brk_stone_2.wav",
+				"brk_stone_3.wav"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.6
+		},
+		"brk_wood": {
+			"files": [
+				"brk_wood_0.ogg",
+				"brk_wood_1.ogg",
+				"brk_wood_2.ogg"
+			],
+			"loop": false,
+			"rms": -14,
+			"seconds": 0.7
+		},
+		"brk_glass": {
+			"files": [
+				"brk_glass_0.ogg",
+				"brk_glass_1.ogg",
+				"brk_glass_2.ogg"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 0.7
+		},
+		"brk_crystal": {
+			"files": [
+				"brk_crystal_0.ogg",
+				"brk_crystal_1.ogg",
+				"brk_crystal_2.ogg"
+			],
+			"loop": false,
+			"rms": -15,
+			"seconds": 1.2
+		},
+		"lnd_stone": {
+			"files": [
+				"lnd_stone_0.wav",
+				"lnd_stone_1.wav",
+				"lnd_stone_2.wav",
+				"lnd_stone_3.wav"
+			],
+			"loop": false,
+			"rms": -21,
+			"seconds": 0.3
+		},
+		"lnd_wood": {
+			"files": [
+				"lnd_wood_0.wav",
+				"lnd_wood_1.wav",
+				"lnd_wood_2.wav"
+			],
+			"loop": false,
+			"rms": -22,
+			"seconds": 0.3
+		},
+		"lnd_glass": {
+			"files": [
+				"lnd_glass_0.wav",
+				"lnd_glass_1.wav",
+				"lnd_glass_2.wav"
+			],
+			"loop": false,
+			"rms": -24,
+			"seconds": 0.35
+		},
+		"lnd_crystal": {
+			"files": [
+				"lnd_crystal_0.wav",
+				"lnd_crystal_1.wav",
+				"lnd_crystal_2.wav"
+			],
+			"loop": false,
+			"rms": -23,
+			"seconds": 0.5
+		},
+		"u_ember": {
+			"files": [
+				"u_ember_0.wav"
+			],
+			"loop": true,
+			"rms": -34,
+			"seconds": 3
+		},
+		"dual_start": {
+			"files": [
+				"dual_start_0.ogg"
+			],
+			"loop": false,
+			"rms": -9,
+			"seconds": 1.6
+		},
+		"dual_meet": {
+			"files": [
+				"dual_meet_0.ogg"
+			],
+			"loop": false,
+			"rms": -8,
+			"seconds": 1.4
+		},
+		"dual_press": {
+			"files": [
+				"dual_press_0.wav"
+			],
+			"loop": true,
+			"rms": -13,
+			"seconds": 2.4
+		},
+		"dual_result": {
+			"files": [
+				"dual_result_0.ogg"
+			],
+			"loop": false,
+			"rms": -9,
+			"seconds": 1.2
+		},
+		"glass_sky": {
+			"files": [
+				"glass_sky_0.ogg"
+			],
+			"loop": false,
+			"rms": -8,
+			"seconds": 2.6
+		},
+		"fall_wind": {
+			"files": [
+				"fall_wind_0.wav"
+			],
+			"loop": true,
+			"rms": -16,
+			"seconds": 2
+		},
+		"dual_land": {
+			"files": [
+				"dual_land_0.ogg"
+			],
+			"loop": false,
+			"rms": -8,
+			"seconds": 1.8
+		},
+		"amb_hollow": {
+			"files": [
+				"amb_hollow_0.wav"
+			],
+			"loop": true,
+			"rms": -23,
+			"seconds": 14
+		},
+		"amb_magma": {
+			"files": [
+				"amb_magma_0.wav"
+			],
+			"loop": true,
+			"rms": -27,
+			"seconds": 9
+		}
+	},
+	"stems": {
+		"drumA": "music_drumA.ogg",
+		"drumB": "music_drumB.ogg",
+		"drumC": "music_drumC.ogg",
+		"drumD": "music_drumD.ogg",
+		"perc": "music_perc.ogg",
+		"accent": "music_accent.ogg",
+		"osti": "music_osti.ogg",
+		"bassA": "music_bassA.ogg",
+		"bassB": "music_bassB.ogg",
+		"bassC": "music_bassC.ogg",
+		"lead": "music_lead.ogg",
+		"double": "music_double.ogg",
+		"pad": "music_pad.ogg"
+	},
+	"loopSamples": 4608000
+}

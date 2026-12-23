@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://b84gqdyqa5lo8"
+path="res://.godot/imported/raster.glsl-5e38bd10a7cf6fc71b4d80c643d5bcbe.res"
+
+[deps]
+
+source_file="res://render/vsm/raster.glsl"
+dest_files=["res://.godot/imported/raster.glsl-5e38bd10a7cf6fc71b4d80c643d5bcbe.res"]
+
+[params]
+
