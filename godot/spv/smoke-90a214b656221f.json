@@ -1,0 +1,2 @@
+{"entries":[{"name":"vs","stage":"vertex","workgroup":[0,0,0],"push":0,"bindings":[{"set":0,"binding":0,"name":"frame","kind":"uniform","detail":""}]},
+{"name":"fs","stage":"fragment","workgroup":[0,0,0],"push":0,"bindings":[{"set":0,"binding":0,"name":"frame","kind":"uniform","detail":""},{"set":0,"binding":4,"name":"sRepeat","kind":"sampler","detail":""},{"set":1,"binding":0,"name":"skyTex","kind":"texture","detail":""}]}]}

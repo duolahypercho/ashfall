@@ -1,0 +1,2 @@
+{"entries":[{"name":"clods","stage":"compute","workgroup":[64,1,1],"push":0,"bindings":[{"set":1,"binding":0,"name":"body","kind":"storage","detail":"rw"}]},
+{"name":"rocks","stage":"compute","workgroup":[16,1,1],"push":0,"bindings":[{"set":1,"binding":0,"name":"body","kind":"storage","detail":"rw"}]}]}

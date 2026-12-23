@@ -1,0 +1,2 @@
+{"entries":[{"name":"vs","stage":"vertex","workgroup":[0,0,0],"push":0,"bindings":[]},
+{"name":"fs","stage":"fragment","workgroup":[0,0,0],"push":0,"bindings":[{"set":1,"binding":0,"name":"fogTex","kind":"texture","detail":""},{"set":1,"binding":1,"name":"fogDepth","kind":"texture","detail":""},{"set":1,"binding":2,"name":"linTex","kind":"texture","detail":""}]}]}

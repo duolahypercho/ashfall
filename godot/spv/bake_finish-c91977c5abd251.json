@@ -1,0 +1,1 @@
+{"entries":[{"name":"main","stage":"compute","workgroup":[8,8,1],"push":0,"bindings":[{"set":1,"binding":0,"name":"info","kind":"uniform","detail":""},{"set":1,"binding":1,"name":"src","kind":"texture","detail":""},{"set":1,"binding":2,"name":"outA","kind":"image","detail":"rgba8unorm"},{"set":1,"binding":3,"name":"outB","kind":"image","detail":"rgba8unorm"}]}]}

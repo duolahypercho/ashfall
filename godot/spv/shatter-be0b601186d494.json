@@ -1,0 +1,5 @@
+{"entries":[{"name":"vs","stage":"vertex","workgroup":[0,0,0],"push":0,"bindings":[{"set":1,"binding":0,"name":"p","kind":"uniform","detail":""},{"set":1,"binding":2,"name":"verts","kind":"storage","detail":"r"}]},
+{"name":"fs","stage":"fragment","workgroup":[0,0,0],"push":0,"bindings":[{"set":0,"binding":3,"name":"sLinear","kind":"sampler","detail":""},{"set":1,"binding":0,"name":"p","kind":"uniform","detail":""},{"set":1,"binding":1,"name":"shot","kind":"texture","detail":""}]},
+{"name":"refractFs","stage":"fragment","workgroup":[0,0,0],"push":0,"bindings":[{"set":1,"binding":0,"name":"p","kind":"uniform","detail":""}]},
+{"name":"lightVs","stage":"vertex","workgroup":[0,0,0],"push":0,"bindings":[{"set":1,"binding":0,"name":"p","kind":"uniform","detail":""}]},
+{"name":"lightFs","stage":"fragment","workgroup":[0,0,0],"push":0,"bindings":[{"set":1,"binding":0,"name":"p","kind":"uniform","detail":""}]}]}

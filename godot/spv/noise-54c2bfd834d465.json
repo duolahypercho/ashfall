@@ -1,0 +1,1 @@
+{"entries":[{"name":"main","stage":"compute","workgroup":[8,8,1],"push":0,"bindings":[{"set":1,"binding":0,"name":"dst","kind":"image","detail":"rgba8unorm"}]}]}

@@ -17,7 +17,7 @@ You need a Mac with Apple silicon and the standard version of [Godot 4.8](https:
    ```
 
 2. Put `Godot.app` in your Applications folder, or in a folder named `godot-engine` inside the project.
-3. Double-click `Play White Ash.command`. The first start prepares the models once, later starts skip that.
+3. Double-click `Play White Ash.command`. The first start prepares the models, which took about ten minutes on a busy Mac Studio. If you stop it, the next start carries on. Later starts skip this step.
 
 If macOS blocks the file, start it from Terminal in the project folder:
 
